@@ -1,0 +1,433 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font: inherit;
+  vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  display: block;
+}
+
+body {
+  line-height: 1;
+}
+
+ol,
+ul {
+  list-style: none;
+}
+
+blockquote,
+q {
+  quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+  content: '';
+  content: none;
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 0;
+}
+
+.employeeSelectContainer {
+  background-color: #e9e9e9;
+  padding: 1em 2em;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0; 
+  left: 0;
+  z-index: 1;
+}
+.employeeSelectContainer div{
+  padding: 0.3em 1em;
+  background-color: white;
+  border-radius: 4px;
+}
+
+.employeeSelect{
+  position: relative;
+  width: 220px;
+  padding: 0.5em 1em;
+  outline: none;
+  border: none;
+}
+.employeeOpti{
+  font-size: 0.8em;
+}
+
+.download {
+  border: 0;
+  background-color: #6868ff;
+  color: white;
+  padding: 1em 2em;
+  border-radius: 3px;
+}
+
+.pdf {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5em;
+}
+
+.a4-page {
+  width: 794px;
+  /* height: 1123px; */
+  margin: 1em auto;
+  /* padding: 2em; */
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  box-sizing: border-box;
+  /* border: 1px solid black; */
+}
+
+/* @media print {
+  .a4-page {
+    box-shadow: none;
+    margin: 0;
+    page-break-after: always;
+  }
+} */
+
+.headerDesign {
+  background-color: #7130A0;
+  width: 100%;
+  height: 50px;
+}
+
+.header2Col {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+}
+
+.header2ColPic {
+  height: 50px;
+  width: 100%;
+  /* border: 1px solid #7130A0; */
+}
+
+.header2ColPic img {
+  height: 60px;
+}
+
+.header2ColPic:nth-child(2) {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+}
+
+.triang {
+  width: 0;
+  height: 0;
+  border-top: 0px solid transparent;
+  border-bottom: 50px solid transparent;
+  border-right: 50px solid #7130A0;
+}
+
+.header2ColPic:last-child {
+  background-color: #7130A0;
+}
+
+.content {
+  margin: 5rem;
+  margin-top: 1rem;
+}
+
+.dateDiv h3 {
+  text-align: end;
+  font-size: 1.2em;
+  font-weight: 700;
+}
+
+.openingMess h4 {
+  margin-top: 3em;
+}
+
+.openingMess p {
+  line-height: 1.3em;
+  padding-top: 1.5em;
+  text-indent: 40px;
+}
+
+.openingMess p b {
+  font-weight: 700;
+}
+
+.postionDetails h3 {
+  margin-top: 1.3em;
+  margin-bottom: 1em;
+  font-weight: 700;
+}
+
+.postionDetails ul {
+  line-height: 1.5em;
+  padding-left: 1em;
+}
+
+b {
+  font-weight: 700;
+}
+
+.CompensationBenefits {
+  padding: 1em 0;
+}
+
+.CompensationBenefits h3 {
+  padding-bottom: 1em;
+  font-weight: 700;
+}
+
+.CompensationBenefits b {
+  font-weight: 700;
+}
+
+.CompensationBenefits ul {
+  list-style: disc;
+  line-height: 1.5em;
+  padding-left: 1em;
+}
+
+.CompensationBenefits ul ul {
+  list-style: circle;
+}
+
+.Responsibilities h3 {
+  margin-top: 1em;
+  padding-bottom: 1em;
+  font-weight: 700;
+}
+
+.Responsibilities p {
+  padding-top: 0.5em;
+  padding-bottom: 1em;
+}
+
+.Responsibilities ul {
+  line-height: 1.5em;
+  list-style: disc;
+  padding-left: 1em;
+}
+
+.footer {
+  background-color: #7130A0;
+  /* height: 6.3%; */
+  padding-top: 1em;
+  padding-bottom: 0.1em;
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.footer div {
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer div:nth-child(1) {
+  background-color: white;
+  width: 65%;
+}
+
+.footer div:nth-child(2) {
+  width: 35%;
+}
+
+.footer p {
+  font-size: 0.85em;
+}
+
+.footer p b {
+  font-weight: 700;
+}
+
+.ConditionsofEmployment h3 {
+  margin-top: 1em;
+  padding-bottom: 1em;
+  font-weight: 700;
+}
+
+.ConditionsofEmployment p {
+  padding: 1em 0;
+  line-height: 1.3em;
+}
+
+.ConditionsofEmployment ul {
+  list-style: disc;
+  padding-left: 1em;
+  line-height: 1.5em;
+}
+
+.AcceptanceofOffer h3 {
+  font-weight: 700;
+  margin-top: 1em;
+  padding-bottom: 0.8em;
+}
+
+.AcceptanceofOffer p {
+  line-height: 1.4em;
+  padding-bottom: 1em;
+}
+
+.AcknowledgmentandAcceptance h3 {
+  font-weight: 700;
+  margin-top: 1em;
+  padding-bottom: 0.8em;
+}
+
+.AcknowledgmentandAcceptance p {
+  line-height: 1.4em;
+}
+
+.StampAndRegard {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.StampAndRegard img {
+  width: 180px;
+}
+
+.StampAndRegard h4 {
+  padding: 1em 0;
+  font-weight: 600;
+}
+
+.StampAndRegard p {
+  line-height: 1.2em;
+}
